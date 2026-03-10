@@ -1,0 +1,6 @@
+@RagPdfDemo_HostAddress = http://localhost:5196
+
+GET {{RagPdfDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
